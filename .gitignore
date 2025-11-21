@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.env.*
+.venv/
+venv/
+build/
+dist/
+
+# FastAPI / coverage
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.svelte-kit/
+
+# Editor
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Docker
+*.log
+!docker-compose*.yml
+
+# Media runtime artifacts
+media/uploads/*
+!media/uploads/.gitkeep
+
+# Tooling artifacts
+tmp/
